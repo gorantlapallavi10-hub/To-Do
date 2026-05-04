@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/To-Do/static/css/main.d920d38b.css",
+    "main.js": "/To-Do/static/js/main.f8ccfd93.js",
+    "index.html": "/To-Do/index.html",
+    "main.d920d38b.css.map": "/To-Do/static/css/main.d920d38b.css.map",
+    "main.f8ccfd93.js.map": "/To-Do/static/js/main.f8ccfd93.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d920d38b.css",
+    "static/js/main.f8ccfd93.js"
+  ]
+}
